@@ -72,7 +72,7 @@ Konkuk University – B.S. in Computer Science Engineering (with College of Educ
 
 > *A programmer·director, rapper, and runner, **GichuL** lives by one motto:*
 > *stay humble, keep building, and never stop learning.* <br/>
-> *And, we have to live healthy and happy life!! 🫡*
+> *And, we all have to live healthy and happy life!! 🫡*
 
 
 ### 🛠️ Tech Stack
