@@ -68,11 +68,11 @@ Konkuk University – B.S. in Computer Science Engineering (with College of Educ
 랩과 러닝, 그리고 이젠 코딩·기획까지... <br/>
 다양한 영역에서 두려워 하지 않고, **"배우고, 만들고, 나누는 삶"** 을 살아가는 사람이 되고자 항상 노력하겠습니다🥹💪
 
-**그리고, 우리 모두 건강하고 행복합시다.**
+**그리고, 우리 모두 건강하고 행복합시다!!🫡**
 
 > *A programmer·director, rapper, and runner, **GichuL** lives by one motto:*
 > *stay humble, keep building, and never stop learning.* <br/>
-> *And, wishing us all good health and happiness.*
+> *And, we have to live healthy and happy life!! 🫡*
 
 
 ### 🛠️ Tech Stack
